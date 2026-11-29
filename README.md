@@ -1,11 +1,11 @@
-
 <!-- ===================================================== -->
 <!--               BURGUNDY LUXURY THEME                   -->
 <!-- ===================================================== -->
 
 <div align="center">
 
- <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:800020,50:B76E79,100:E8B4B8&text=Samyuktha%20P.V.&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Computer%20Science%20%26%20Business%20Systems%20%7C%20Technology%20%7C%20Research&descAlignY=58&descSize=16" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:800020,50:B76E79,100:E8B4B8&text=Samyuktha%20P.V.&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Computer%20Science%20%26%20Business%20Systems%20%7C%20Technology%20%7C%20Research&descAlignY=58&descSize=16" width="100%" />
+
   <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=22&duration=3000&pause=1000&color=B76E79&center=true&vCenter=true&width=650&lines=Hello%2C+Welcome+to+my+GitHub!;B.Tech+CSBS+Student;Aspiring+Data+Analyst;Exploring+AI+%26+Technology;Learning+and+Building+Every+Day" alt="Typing SVG" />
 
   <br/>
@@ -44,9 +44,8 @@ I'm passionate about exploring the intersection of technology, business, and cre
 
 <td width="35%" align="center" valign="middle">
 
-<img src="https://raw.githubusercontent.com/samyukthavelusamy14/samyukthavelusamy14/main/profile.jpg.jpeg"
-     width="220"
-     alt="Samyuktha Profile Picture" />
+<img src="https://raw.githubusercontent.com/samyukthavelusamy14/samyukthavelusamy14/main/profile.jpg.jpeg" width="220" alt="Samyuktha Profile Picture" />
+
 </td>
 </tr>
 </table>
