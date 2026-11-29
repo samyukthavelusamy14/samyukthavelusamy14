@@ -54,44 +54,6 @@ I'm passionate about exploring the intersection of technology, business, and cre
 
 ---
 
-## 🚀 Projects & Research
-
-| Project | Description |
-|---|---|
-| **SocialImpact AI** | An individual research project exploring AI for social impact. |
-| **CivicFix AI** | A project focused on technology-driven civic problem solving. |
-| **GovTrack AI** | A team project exploring anomaly detection using Isolation Forest. |
-| **Digital Payments & Financial Behaviour** | Survey-based research exploring how digital payment adoption influences saving and spending behaviour among college students. |
-
----
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=samyukthavelusamy14&show_icons=true&theme=rose&title_color=800020&icon_color=B76E79&text_color=555555&bg_color=FFF5F6&border_color=E8B4B8&hide_border=false" />
-
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=samyukthavelusamy14E&layout=compact&theme=rose&title_color=800020&text_color=555555&bg_color=FFF5F6&border_color=E8B4B8" />
-
-</div>
-
-<div align="center">
-
-  <img src="https://streak-stats.demolab.com?user=samyukthavelusamy14&theme=rose&ring=800020&fire=B76E79&currStreakLabel=800020&sideLabels=800020&background=FFF5F6&border=E8B4B8" width="70%" />
-
-</div>
-
----
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=samyukthavelusamy14&bg_color=FFF5F6&color=800020&line=B76E79&point=800020&area=true&hide_border=false&border_color=E8B4B8" width="100%" />
-
-</div>
-
-
 ## 🌐 Connect With Me
 
 <div align="center">
