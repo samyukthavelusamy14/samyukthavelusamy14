@@ -5,8 +5,7 @@
 
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:800020,50:B76E79,100:E8B4B8&text=Samyuktha%20P.V.&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Computer%20Science%20%7C%20Technology%20%7C%20Research&descAlignY=58&descSize=16" width="100%" />
-
+ <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:800020,50:B76E79,100:E8B4B8&text=Samyuktha%20P.V.&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Computer%20Science%20%26%20Business%20Systems%20%7C%20Technology%20%7C%20Research&descAlignY=58&descSize=16" width="100%" />
   <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=22&duration=3000&pause=1000&color=B76E79&center=true&vCenter=true&width=650&lines=Hello%2C+Welcome+to+my+GitHub!;B.Tech+CSBS+Student;Aspiring+Data+Analyst;Exploring+AI+%26+Technology;Learning+and+Building+Every+Day" alt="Typing SVG" />
 
   <br/>
@@ -25,7 +24,7 @@
 <tr>
 <td width="65%" valign="middle">
 
-### Hi, I'm Samyuktha! 👋
+### Hi, I'm Samyuktha Velusamy! 👋
 
 I'm a **2nd-year B.Tech Computer Science and Business Systems (CSBS)** student at **KGiSL Institute of Technology, Coimbatore**.
 
@@ -35,8 +34,7 @@ I'm passionate about exploring the intersection of technology, business, and cre
 - 📊 Interested in Data Analytics
 - 💻 Exploring Web Development
 - 📱 Learning Digital Marketing
-- 🤖 Curious about AI and emerging technologies
-- 🔬 Interested in Research and Economics
+- 🔬 Interested in Research and documentation
 - 🎨 Exploring UI/UX and creative design
 - 🌱 Continuously learning and improving my skills
 
