@@ -46,8 +46,9 @@ I'm passionate about exploring the intersection of technology, business, and cre
 
 <td width="35%" align="center" valign="middle">
 
-<img src="./profile.jpg" width="220" alt="Samyuktha Profile Picture" />
-
+<img src="https://raw.githubusercontent.com/samyukthavelusamy14/samyukthavelusamy14/main/profile.jpg.jpeg"
+     width="220"
+     alt="Samyuktha Profile Picture" />
 </td>
 </tr>
 </table>
