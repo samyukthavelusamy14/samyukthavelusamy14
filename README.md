@@ -82,47 +82,15 @@ technical events, organizing student activities and sharing knowledge.
 </tr>
 </table>
 
----
-
-<!-- TECH STACK -->
-
-<h2 align="center">💻 Tech Stack & Skills</h2>
-
-<p align="center">
-  <b>Programming & Web Development</b>
-</p>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,c,js,html,css&theme=light" alt="Programming Skills"/>
-</p>
-
-<p align="center">
-  <b>Database & Data Analytics</b>
-</p>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=mysql&theme=light" alt="MySQL"/>
-  <img src="https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Data%20Analytics-800020?style=for-the-badge"/>
-</p>
-
-<p align="center">
-  <b>Design & Productivity</b>
-</p>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=canva,figma,vscode,git,github&theme=light" alt="Tools"/>
-</p>
-
 <p align="center">
   <b>Areas of Interest</b>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Artificial%20Intelligence-800020?style=flat-square"/>
+  <img src="https://img.shields.io/badge/ui/ux design 800020?style=flat-square"/>
   <img src="https://img.shields.io/badge/Digital%20Marketing-B76E79?style=flat-square"/>
   <img src="https://img.shields.io/badge/Research-E8B4B8?style=flat-square&labelColor=800020"/>
-  <img src="https://img.shields.io/badge/Economics-800020?style=flat-square"/>
+  <img src="https://img.shields.io/badge/web development-800020?style=flat-square"/>
   <img src="https://img.shields.io/badge/Data%20Analysis-B76E79?style=flat-square"/>
 </p>
 <!-- PROFESSIONAL INTERESTS -->
@@ -135,109 +103,15 @@ technical events, organizing student activities and sharing knowledge.
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Artificial%20Intelligence-800020?style=for-the-badge&logo=openai&logoColor=white"/>
+  <img src="https://img.shields.io/badge/ui/ux design-800020?style=for-the-badge&logo=openai&logoColor=white"/>
   <img src="https://img.shields.io/badge/Web%20Development-B76E79?style=for-the-badge&logo=html5&logoColor=white"/>
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Research-E8B4B8?style=for-the-badge&labelColor=800020"/>
-  <img src="https://img.shields.io/badge/Financial%20Economics-800020?style=for-the-badge"/>
 </p>
 
----
-
-<!-- GITHUB STATISTICS -->
-
-<h2 align="center">📊 GitHub Statistics</h2>
-
-<p align="center">
-  <img width="49%"
-    src="https://github-readme-stats.vercel.app/api?username=[YOUR_GITHUB_USERNAME]&show_icons=true&hide_border=true&title_color=800020&icon_color=B76E79&text_color=5B4650&bg_color=FFFFFF"
-    alt="GitHub Statistics"/>
-
-  <img width="49%"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=[YOUR_GITHUB_USERNAME]&layout=compact&hide_border=true&title_color=800020&text_color=5B4650&bg_color=FFFFFF"
-    alt="Most Used Languages"/>
-</p>
-
----
-
-<!-- CONTRIBUTION STREAK -->
-
-<h2 align="center">🔥 GitHub Contribution Streak</h2>
-
-<p align="center">
-  <img width="80%"
-    src="https://streak-stats.demolab.com?user=[YOUR_GITHUB_USERNAME]&theme=default&hide_border=true&background=FFFFFF&ring=800020&fire=B76E79&currStreakLabel=800020&sideLabels=800020&currStreakNum=B76E79&sideNums=800020&dates=927D83"
-    alt="GitHub Streak"/>
-</p>
-
----
-
-<!-- ACTIVITY GRAPH -->
-
-<h2 align="center">📈 Contribution Activity</h2>
-
-<p align="center">
-  <img width="95%"
-    src="https://github-readme-activity-graph.vercel.app/graph?username=[YOUR_GITHUB_USERNAME]&bg_color=FFFFFF&color=800020&line=B76E79&point=E8B4B8&area=true&hide_border=true"
-    alt="GitHub Activity Graph"/>
-</p>
-
----
-
-<!-- CONTRIBUTION SNAKE -->
-
-<h2 align="center">🐍 My Contribution Journey</h2>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/[YOUR_GITHUB_USERNAME]/[YOUR_GITHUB_USERNAME]/output/github-contribution-grid-snake.svg"
-    alt="Contribution Snake Animation"/>
-</p>
-
-<!--
-GITHUB ACTION SETUP
-
-Create:
-.github/workflows/snake.yml
-
-Paste the following workflow:
-
--->
-
-<!--
-name: Generate Contribution Snake
-
-on:
-  schedule:
-    - cron: "0 0 * * *"
-  workflow_dispatch:
-
-permissions:
-  contents: write
-
-jobs:
-  generate:
-    runs-on: ubuntu-latest
-
-    steps:
-      - name: Generate Snake Animation
-        uses: Platane/snk/svg-only@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/github-contribution-grid-snake.svg
-
-      - name: Deploy Snake Animation
-        uses: crazy-max/ghaction-github-pages@v4
-        with:
-          target_branch: output
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
--->
-
----
+y</h2>
 
 <!-- CONNECT WITH ME -->
 
