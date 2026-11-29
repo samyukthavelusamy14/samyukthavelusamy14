@@ -1,164 +1,123 @@
-<!--
-╔══════════════════════════════════════════════════════════════╗
-║                 SAMYUKTHA P.V. | GITHUB PROFILE              ║
-║                     BURGUNDY LUXURY THEME                    ║
-║                                                              ║
-║              Primary: #800020                                ║
-║              Rose:    #B76E79                                ║
-║              Blush:   #E8B4B8                                ║
-╚══════════════════════════════════════════════════════════════╝
--->
 
-<!-- HEADER BANNER -->
+<!-- ===================================================== -->
+<!--               BURGUNDY LUXURY THEME                   -->
+<!-- ===================================================== -->
 
-<picture>
-  <source media="(prefers-color-scheme: dark)"
-    srcset="https://capsule-render.vercel.app/api?type=waving&color=0:800020,50:B76E79,100:E8B4B8&height=230&section=header&text=Welcome%20to%20my%20GitHub&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
-  <source media="(prefers-color-scheme: light)"
-    srcset="https://capsule-render.vercel.app/api?type=waving&color=0:B76E79,50:E8B4B8,100:800020&height=230&section=header&text=Welcome%20to%20my%20GitHub&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:800020,50:B76E79,100:E8B4B8&height=230&section=header&text=Welcome%20to%20my%20GitHub&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%" alt="Burgundy Luxury Banner"/>
-</picture>
+<div align="center">
 
-<!-- INTRODUCTION -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:800020,50:B76E79,100:E8B4B8&text=Samyuktha%20P.V.&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Computer%20Science%20%7C%20Technology%20%7C%20Research&descAlignY=58&descSize=16" width="100%" />
 
-<h1 align="center">
-  Hey there, I'm Samyuktha P.V. 👋
-</h1>
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=22&duration=3000&pause=1000&color=B76E79&center=true&vCenter=true&width=650&lines=Hello%2C+Welcome+to+my+GitHub!;B.Tech+CSBS+Student;Aspiring+Data+Analyst;Exploring+AI+%26+Technology;Learning+and+Building+Every+Day" alt="Typing SVG" />
 
-<h3 align="center">
-  B.Tech CSBS Student | Aspiring Data Analyst | Digital Marketing Enthusiast
-</h3>
+  <br/>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=500&size=21&pause=1000&color=B76E79&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+profile!;Exploring+AI+%26+Technology;Passionate+about+Data+Analytics;Interested+in+Digital+Marketing+%26+Research;Learning+Today%2C+Building+Tomorrow" alt="Typing Animation"/>
-</p>
+  <img src="https://img.shields.io/badge/Student-B.Tech%20CSBS-800020?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Location-Coimbatore%2C%20India-B76E79?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Focus-Learning%20%26%20Building-E8B4B8?style=for-the-badge"/>
 
-<p align="center">
-  <img src="https://img.shields.io/github/followers/[YOUR_GITHUB_USERNAME]?label=Followers&style=for-the-badge&color=800020&labelColor=2D1720"/>
-  <img src="https://img.shields.io/github/stars/[YOUR_GITHUB_USERNAME]?label=Stars&style=for-the-badge&color=B76E79&labelColor=2D1720"/>
-  <img src="https://komarev.com/ghpvc/?username=[YOUR_GITHUB_USERNAME]&label=Profile%20Views&color=800020&style=for-the-badge"/>
-</p>
-
-<p align="center">
-  <i>Creating • Exploring • Researching • Growing</i>
-</p>
+</div>
 
 ---
 
-<!-- ABOUT ME -->
+## 💗 About Me
 
-<h2 align="center">🍷 About Me</h2>
-
-<table align="center" border="0">
+<table>
 <tr>
 <td width="65%" valign="middle">
 
-### Hello! I'm Samyuktha P.V. ✨
+### Hi, I'm Samyuktha! 👋
 
-- 🎓 Second-year B.Tech student in Computer Science and Business Systems (CSBS).
-- 🏛️ Studying at KGiSL Institute of Technology, Coimbatore.
-- 💻 Interested in Data Analytics, Web Development and Digital Marketing.
-- 🤖 Exploring Artificial Intelligence and emerging technologies.
-- 📊 Interested in research, economics and data-driven decision-making.
-- 🔍 Working on research-oriented projects and innovative ideas.
-- 🌱 Continuously developing my technical and professional skills.
-- 🎯 Aspiring to build a career in Data Analytics and Digital Marketing.
-- 📍 Coimbatore, Tamil Nadu, India.
+I'm a **2nd-year B.Tech Computer Science and Business Systems (CSBS)** student at **KGiSL Institute of Technology, Coimbatore**.
 
-**Beyond coding:**
+I'm passionate about exploring the intersection of technology, business, and creativity.
 
-I enjoy exploring new technologies, conducting research, participating in
-technical events, organizing student activities and sharing knowledge.
+- 🎓 Pursuing B.Tech in CSBS
+- 📊 Interested in Data Analytics
+- 💻 Exploring Web Development
+- 📱 Learning Digital Marketing
+- 🤖 Curious about AI and emerging technologies
+- 🔬 Interested in Research and Economics
+- 🎨 Exploring UI/UX and creative design
+- 🌱 Continuously learning and improving my skills
 
-> "Turning curiosity into knowledge and ideas into impact."
+**My goal:** To turn ideas into meaningful projects and use technology to solve real-world problems.
 
 </td>
 
 <td width="35%" align="center" valign="middle">
 
-<img src="C:\Users\KiTE\Downloads\WhatsApp Image 2026-11-29 at 6.06.33 PM.jpeg" width="240" alt="Samyuktha's Profile Image"/>
+<img src="C:\Users\KiTE\Downloads\WhatsApp Image 2026-11-29 at 6.06.33 PM.jpeg./profile.jpg" width="220" alt="Samyuktha Profile Picture" />
 
 </td>
 </tr>
 </table>
 
-<p align="center">
-  <b>Areas of Interest</b>
-</p>
+---
 
-<p align="center">
-  <img src="https://img.shields.io/badge/ui/ux design 800020?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Digital%20Marketing-B76E79?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Research-E8B4B8?style=flat-square&labelColor=800020"/>
-  <img src="https://img.shields.io/badge/web development-800020?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Data%20Analysis-B76E79?style=flat-square"/>
-</p>
-<!-- PROFESSIONAL INTERESTS -->
+## 🚀 Projects & Research
 
-<h2 align="center">🎯 Professional Interests</h2>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Data%20Analytics-800020?style=for-the-badge&logo=googleanalytics&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Digital%20Marketing-B76E79?style=for-the-badge&logo=googlemarketingplatform&logoColor=white"/>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/ui/ux design-800020?style=for-the-badge&logo=openai&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Web%20Development-B76E79?style=for-the-badge&logo=html5&logoColor=white"/>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Research-E8B4B8?style=for-the-badge&labelColor=800020"/>
-</p>
-
-y</h2>
-
-<!-- CONNECT WITH ME -->
-
-<h2 align="center">🤝 Let's Connect</h2>
-
-<p align="center">
-  <i>Always open to learning, networking and collaborating!</i>
-</p>
-
-<p align="center">
-
-  <a href="https://www.linkedin.com/in/samyuktha-velusamy-002938377?utm_source=share_via&utm_content=profile&utm_medium=member_android"/>
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-800020?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
- <a href="https://www.instagram.com/_.samyukthaaaa._?jplx=a2l0enQ3bndjdjN5"/>
-    <img src="https://img.shields.io/badge/Instagram-Follow-800020?style=for-the-badge&logo=instagram&logoColor=white"/>
-  </a>
-  <a href="mailto: samyukthavelusamy14@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-B76E79?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-
-</p>
+| Project | Description |
+|---|---|
+| **SocialImpact AI** | An individual research project exploring AI for social impact. |
+| **CivicFix AI** | A project focused on technology-driven civic problem solving. |
+| **GovTrack AI** | A team project exploring anomaly detection using Isolation Forest. |
+| **Digital Payments & Financial Behaviour** | Survey-based research exploring how digital payment adoption influences saving and spending behaviour among college students. |
 
 ---
 
-<!-- FOOTER -->
+## 📊 GitHub Statistics
 
-<h2 align="center">✨ Thanks for Visiting!</h2>
+<div align="center">
 
-<p align="center">
-  <b>Keep Learning. Keep Building. Keep Growing.</b>
-  <br/><br/>
-  <i>Every great journey begins with curiosity.</i>
-</p>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=samyukthavelusamy14&show_icons=true&theme=rose&title_color=800020&icon_color=B76E79&text_color=555555&bg_color=FFF5F6&border_color=E8B4B8&hide_border=false" />
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Made%20with-Passion-800020?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Always-Learning-B76E79?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Powered%20by-Curiosity-E8B4B8?style=flat-square&labelColor=800020"/>
-</p>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=samyukthavelusamy14E&layout=compact&theme=rose&title_color=800020&text_color=555555&bg_color=FFF5F6&border_color=E8B4B8" />
 
-<!-- BURGUNDY LUXURY WAVING FOOTER -->
+</div>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)"
-    srcset="https://capsule-render.vercel.app/api?type=waving&color=0:800020,50:B76E79,100:E8B4B8&height=140&section=footer&animation=fadeIn"/>
-  <source media="(prefers-color-scheme: light)"
-    srcset="https://capsule-render.vercel.app/api?type=waving&color=0:B76E79,50:E8B4B8,100:800020&height=140&section=footer&animation=fadeIn"/>
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:800020,50:B76E79,100:E8B4B8&height=140&section=footer&animation=fadeIn" width="100%" alt="Burgundy Footer"/>
-</picture>
+<div align="center">
+
+  <img src="https://streak-stats.demolab.com?user=samyukthavelusamy14&theme=rose&ring=800020&fire=B76E79&currStreakLabel=800020&sideLabels=800020&background=FFF5F6&border=E8B4B8" width="70%" />
+
+</div>
+
+---
+
+## 📈 Contribution Activity
+
+<div align="center">
+
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=samyukthavelusamy14&bg_color=FFF5F6&color=800020&line=B76E79&point=800020&area=true&hide_border=false&border_color=E8B4B8" width="100%" />
+
+</div>
+
+
+## 🌐 Connect With Me
+
+<div align="center">
+
+  <a href="https://www.linkedin.com/in/samyuktha-velusamy-002938377/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-800020?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+
+  <a href="https://www.instagram.com/_.samyukthaaaa._/">
+    <img src="https://img.shields.io/badge/Instagram-Follow-B76E79?style=for-the-badge&logo=instagram&logoColor=white"/>
+  </a>
+
+  <a href="mailto:samyukthavelusamy14@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-E8B4B8?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+
+</div>
+
+---
+
+<div align="center">
+
+### ✨ A Little Reminder
+
+*"Dream. Learn. Build. Repeat."*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:800020,50:B76E79,100:E8B4B8&section=footer" width="100%"/>
+
+</div>
