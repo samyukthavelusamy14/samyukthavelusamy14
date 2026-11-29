@@ -46,7 +46,7 @@ I'm passionate about exploring the intersection of technology, business, and cre
 
 <td width="35%" align="center" valign="middle">
 
-<img src="C:\Users\KiTE\Downloads\WhatsApp Image 2026-11-29 at 6.06.33 PM.jpeg./profile.jpg" width="220" alt="Samyuktha Profile Picture" />
+<img src="./profile.jpg" width="220" alt="Samyuktha Profile Picture" />
 
 </td>
 </tr>
